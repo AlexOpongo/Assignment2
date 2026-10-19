@@ -55,9 +55,13 @@ function getAverage(scores) {
 }
 
 // 6. Display the results
-console.log("--------------------");
-console.log(`Passed: ${countPassed(scores)} of ${scores.length}`);
-console.log(`Class average: ${getAverage(scores)}`);
+console.log(`
+
+    ---
+    Passed: ${countPassed(scores)} of ${scores.length}
+    Class average: ${getAverage(scores)}
+
+    `);
 
 
 
